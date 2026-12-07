@@ -1,4 +1,5 @@
 # QA Portfolio — Stepik Web Flow (Manual & API/SQL Basics)
+**Author:** Dmitrii Moiseev (Damian Moses) | [LinkedIn](https://www.linkedin.com/in/dmitrii-damian-moses)
 
 Practical QA documentation built around real user flows on **Stepik** (`https://stepik.org`), focusing on course discovery, lesson navigation, progress/enrollment states, and basic API/SQL verification examples.
 
